@@ -48,7 +48,7 @@ They change only when `access-gate-sui` publishes a new deployment record. Bump
   `GateExecutor` and apps wire in their wallet adapters. Relay access for an upload (consume +
   signed proof, resumable) is `createGatedAccess` in `@meddleware/walrus-storage-client/flow`, fed this
   composable's `buildConsume`.
-- **Upload conventions come from `@meddleware/walrus-storage-client/flow`.** `UploadProgress`,
+- **Upload conventions come from `@meddleware/walrus-storage-client/flow`.** `uploadFailureMessage` (plain words for a gateway refusal), `UploadProgress`,
   `UploadStepKey`, `BlobUploadResult`, `ExistingCopy`, `getCertifyRetry` and
   `getDuplicateExisting` are defined there and imported here. The stepper catalogue
   (`CORE_UPLOAD_STEPS`, `GATED_UPLOAD_STEPS`) is UI and stays here. Import only the `./flow`

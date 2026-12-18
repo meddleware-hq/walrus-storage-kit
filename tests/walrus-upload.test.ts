@@ -180,6 +180,19 @@ describe('WalrusUpload: what is passed to the upload', () => {
     expect(w.emitted('uploaded')).toBeUndefined()
     expect(w.emitted('settled')).toHaveLength(1)
   })
+
+  // FU-0280: a refusal by the gateway in front of the relay (the SDK error carries its status and parsed body) reads as a sentence and a next step, never as a status.
+  it('shows a gateway refusal as a plain sentence and a next step', async () => {
+    const refusal = Object.assign(new Error('429 rate limit exceeded'), { status: 429, error: { error: 'rate limit exceeded' } })
+    const w = mountWidget(vi.fn<Perform>(async () => { throw refusal }))
+    await flushPromises()
+    await toReview(w)
+    await upload(w)
+    const text = w.get('[role="alert"]').text()
+    expect(text).toMatch(/too many requests/i)
+    expect(text).toMatch(/try again/i)
+    expect(text).not.toMatch(/429|rate limit exceeded/)
+  })
 })
 
 // The estimated cost line: storage in WAL (follows the duration), the relay fee in SUI, and plain words when the fee is unknown, above the limit or absent.

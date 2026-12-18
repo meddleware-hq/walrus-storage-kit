@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+## [0.1.47] - 2026-12-18
+
+### Changed
+
+- The upload widget shows a refusal by the access gate in front of the relay (too many requests, a sign-in that did not check out, a busy service) as a plain sentence and a next step instead of the SDK's status text, through `uploadFailureMessage` from `@meddleware/walrus-storage-client` 0.0.39; any other error keeps its own message. `@meddleware/walrus-storage-client` is `^0.0.39` (FU-0280).
+
 ## [0.1.46] - 2026-12-10
 
 - `@meddleware/access-gate-client` 0.0.17 (the republished testnet `access_gate`, FU-0244), `@meddleware/frontend-config` 0.0.21 and Playwright 1.66 (FU-0152).

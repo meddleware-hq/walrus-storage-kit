@@ -19,6 +19,7 @@ import {
   getCertifyRetry,
   getUploadRetry,
   getDuplicateExisting,
+  uploadFailureMessage,
   type BlobUploadResult as UploadResult,
   type ExistingCopy,
   type UploadProgress,
@@ -329,7 +330,7 @@ async function upload(force = false): Promise<void> {
       pendingCertify.value = retry
     } else {
       pendingUpload.value = getUploadRetry<UploadResult>(e)
-      error.value = errorMessage(e)
+      error.value = uploadFailureMessage(e, errorMessage)
     }
   } finally {
     // The transient step text only lives in the dialog; the persistent "Uploaded ✓" is the
@@ -364,7 +365,7 @@ async function runPendingUpload(): Promise<void> {
       pendingCertify.value = certify
     } else {
       pendingUpload.value = getUploadRetry<UploadResult>(e)
-      error.value = errorMessage(e)
+      error.value = uploadFailureMessage(e, errorMessage)
     }
   } finally {
     retryingUpload.value = false
@@ -404,7 +405,7 @@ async function runPendingCertify(): Promise<void> {
   } catch (e) {
     if (!current.isCurrent()) return
     // Keep the pending state so the user can try again (e.g. they rejected the prompt once more).
-    error.value = errorMessage(e)
+    error.value = uploadFailureMessage(e, errorMessage)
   } finally {
     certifying.value = false
     emit('settled')
