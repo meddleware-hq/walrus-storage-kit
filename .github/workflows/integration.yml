@@ -38,7 +38,7 @@ jobs:
       - name: Checkout walrus-storage-client (provides localnet/ harness)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: meddleware-org/walrus-storage-client
+          repository: meddleware-hq/walrus-storage-client
           # walrus-storage-client `main` at a811491, the localnet harness on the Sui 1.85.2 node image and Walrus testnet-v1.61.0, with the WAL
           # funding that fails fast, a 300 s faucet wait and the container diagnostics printed when the faucet does not answer (the nightly
           # failed there on 2026-12-16, -17 and -19; use the next tag's commit once it is released).
@@ -48,7 +48,7 @@ jobs:
       - name: Checkout access-gate-sui (sibling, for the localnet gate deploy)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: meddleware-org/access-gate-sui
+          repository: meddleware-hq/access-gate-sui
           # The commit of the access-gate-sui v0.0.17 tag, built with the toolchain the harness installs.
           ref: ${{ vars.ACCESS_GATE_REF || 'b7512c6dcbac78ab3ec6837138bb65b186d4032f' }}
           path: repos/access-gate-sui

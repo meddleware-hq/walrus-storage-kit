@@ -3,11 +3,11 @@
 [![License: 0BSD](https://img.shields.io/badge/license-0BSD-blue)](LICENSE)
 
 Shared Vue 3 UI for the Walrus upload relay: relay selection + tip estimation, NFT-gate access,
-and a blob-upload widget. Built on [`@meddleware/walrus-storage-client`](https://github.com/meddleware-org/walrus-storage-client)
-(its `./flow` upload conventions) and [`@meddleware/access-gate-client`](https://github.com/meddleware-org/access-gate-client)
+and a blob-upload widget. Built on [`@meddleware/walrus-storage-client`](https://github.com/meddleware-hq/walrus-storage-client)
+(its `./flow` upload conventions) and [`@meddleware/access-gate-client`](https://github.com/meddleware-hq/access-gate-client)
 (gate reads and the purchase/consume transactions).
 
-Consumed by [`@meddleware/walrus-storage-ui`](https://github.com/meddleware-org/walrus-storage-ui) (the standalone
+Consumed by [`@meddleware/walrus-storage-ui`](https://github.com/meddleware-hq/walrus-storage-ui) (the standalone
 uploader) and the token-issuance app (icon upload), so the relay logic lives in exactly one place.
 
 ## Install
