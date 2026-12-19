@@ -60,6 +60,9 @@ jobs:
 
       # The suiup archive is verified against a pinned SHA-256, and so is the installed `sui` binary.
       - name: Install sui CLI (suiup)
+        # An authenticated release lookup: the anonymous API limit is per runner IP and fails the job at random. The token is the job's read-only one.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           curl -fsSLo /tmp/suiup.tgz "https://github.com/MystenLabs/suiup/releases/download/v0.1.1/suiup-Linux-musl-x86_64.tar.gz"
           echo "9c5edde34ce0af8772f4e2e8be9ad959bebe481ad5d2a3dbe0a68fb183353685  /tmp/suiup.tgz" | sha256sum -c -
