@@ -41,23 +41,23 @@
     "shots": "SHOTS=1 playwright test"
   },
   "peerDependencies": {
-    "@meddleware/design-tokens": "^0.1.17",
-    "@meddleware/ui": "^0.1.50",
+    "@meddleware/design-tokens": "^0.1.18",
+    "@meddleware/ui": "^0.1.51",
     "@mysten/sui": "^3.1.1",
     "@mysten/walrus": "^2.0.4",
     "vue": "^3.5.0"
   },
   "dependencies": {
-    "@meddleware/access-gate-client": "^0.0.17",
-    "@meddleware/walrus-storage-client": "^0.0.39",
-    "@meddleware/web-utils": "^0.0.8"
+    "@meddleware/access-gate-client": "^0.0.19",
+    "@meddleware/walrus-storage-client": "^0.0.41",
+    "@meddleware/web-utils": "^0.0.9"
   },
   "devDependencies": {
     "@axe-core/playwright": "~4.14.0",
-    "@meddleware/design-tokens": "^0.1.17",
-    "@meddleware/eslint-config": "^0.0.6",
-    "@meddleware/frontend-config": "^0.0.22",
-    "@meddleware/ui": "^0.1.50",
+    "@meddleware/design-tokens": "^0.1.18",
+    "@meddleware/eslint-config": "^0.0.7",
+    "@meddleware/frontend-config": "^0.0.23",
+    "@meddleware/ui": "^0.1.51",
     "@mysten/sui": "^3.1.1",
     "@mysten/walrus": "^2.0.4",
     "@playwright/test": "~1.66.0",
