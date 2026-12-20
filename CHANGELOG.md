@@ -4,7 +4,12 @@ All notable changes to `@meddleware/walrus-storage-kit` (published before 2026-1
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows
 [Semantic Versioning](https://semver.org/). Before 0.2.0, breaking changes ship as patch releases.
 
-## [Unreleased]
+## [0.1.49] - 2026-12-20
+
+### Changed
+
+- Platform packages moved to their latest releases: `@meddleware/access-gate-client` 0.0.20, `@meddleware/walrus-storage-client` 0.0.42, `@meddleware/ui` 0.1.52, `@meddleware/design-tokens` 0.1.19, `@meddleware/web-utils` 0.0.10, `@meddleware/eslint-config` 0.0.8, `@meddleware/frontend-config` 0.0.24.
+- The browser-test workflow is read from `meddleware-hq/web-foundation` (the foundation packages moved into that one repository).
 
 ## [0.1.48] - 2026-12-19
 
