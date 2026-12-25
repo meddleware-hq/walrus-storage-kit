@@ -4,7 +4,7 @@ All notable changes to `@meddleware/walrus-storage-kit` (published before 2026-1
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows
 [Semantic Versioning](https://semver.org/). Before 0.2.0, breaking changes ship as patch releases.
 
-## [Unreleased]
+## [0.1.50] - 2026-12-25
 
 - CI: the Sui CLI is pinned to 1.86.1 (testnet-v1.86.1, binary checksum `2eff15ea…`), the release both networks run since 2026-12-16 (protocol 147); 1.85.2 refused to serialise an upgrade there (workspace FU-0331).
 - CI: the integration workflow checks out the walrus-storage-client commit whose localnet harness runs Walrus testnet-v1.62.0, the release the platform runs (workspace FU-0378).
