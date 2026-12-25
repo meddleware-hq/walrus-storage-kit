@@ -10,6 +10,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - CI: the integration workflow checks out the walrus-storage-client commit whose localnet harness runs Walrus testnet-v1.62.0, the release the platform runs (workspace FU-0378).
 - CI: the green-CI read is pinned to the web-foundation commit that refuses a tag on a commit that is not on main, even when the CI fallback would pass (workspace FU-0361).
 - Dependencies: an override gives postcss-html (stylelint's HTML/Vue syntax, development only) htmlparser2 ^12, so domutils is 4.1.2 and the high advisories of 2026-12-24 no longer fail the audit.
+- Dependencies: `@meddleware/walrus-storage-client` ^0.0.43 (its localnet harness fix; no API change).
+- CI: the localnet harness is pinned to walrus-storage-client d9d6cd0, which allows the toolchain change for the throwaway access_gate publish (the nightly was red on the 1.85.2 record).
 
 ## [0.1.49] - 2026-12-20
 

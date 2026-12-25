@@ -49,7 +49,7 @@
   },
   "dependencies": {
     "@meddleware/access-gate-client": "^0.0.20",
-    "@meddleware/walrus-storage-client": "^0.0.42",
+    "@meddleware/walrus-storage-client": "^0.0.43",
     "@meddleware/web-utils": "^0.0.10"
   },
   "devDependencies": {
