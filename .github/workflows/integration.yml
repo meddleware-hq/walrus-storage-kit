@@ -39,11 +39,11 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: meddleware-hq/walrus-storage-client
-          # walrus-storage-client `main` at 9f8f1b3, the localnet harness on the Sui 1.86.1 node image (the CLI below is the same release,
-          # workspace FU-0331) and Walrus testnet-v1.61.0, with the WAL funding that fails fast, a 300 s faucet wait and the container
-          # diagnostics printed when the faucet does not answer (the nightly failed there on 2026-12-16, -17 and -19); use the next tag's
-          # commit once it is released.
-          ref: ${{ vars.WALRUS_CLIENT_REF || '9f8f1b3cf324bf5be1be862387581e0f2b78d453' }}
+          # walrus-storage-client `main` at b5d7207, the localnet harness on the Sui 1.86.1 node image (the CLI below is the same release,
+          # workspace FU-0331) and Walrus testnet-v1.62.0 (workspace FU-0378), with the WAL funding that fails fast, a 300 s faucet wait and
+          # the container diagnostics printed when the faucet does not answer (the nightly failed there on 2026-12-16, -17 and -19); use the
+          # next tag's commit once it is released.
+          ref: ${{ vars.WALRUS_CLIENT_REF || 'b5d720728d6cd09493646fdbe9eff6ec4bd738e9' }}
           path: repos/walrus-storage-client
 
       - name: Checkout access-gate-sui (sibling, for the localnet gate deploy)

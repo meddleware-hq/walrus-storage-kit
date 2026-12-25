@@ -7,6 +7,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 ## [Unreleased]
 
 - CI: the Sui CLI is pinned to 1.86.1 (testnet-v1.86.1, binary checksum `2eff15ea…`), the release both networks run since 2026-12-16 (protocol 147); 1.85.2 refused to serialise an upgrade there (workspace FU-0331).
+- CI: the integration workflow checks out the walrus-storage-client commit whose localnet harness runs Walrus testnet-v1.62.0, the release the platform runs (workspace FU-0378).
 - CI: the green-CI read is pinned to the web-foundation commit that refuses a tag on a commit that is not on main, even when the CI fallback would pass (workspace FU-0361).
 - Dependencies: an override gives postcss-html (stylelint's HTML/Vue syntax, development only) htmlparser2 ^12, so domutils is 4.1.2 and the high advisories of 2026-12-24 no longer fail the audit.
 
